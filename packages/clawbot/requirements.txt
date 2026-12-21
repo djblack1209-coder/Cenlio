@@ -58,7 +58,7 @@ ta~=0.11.0                # 技术分析指标库（RSI/MACD/布林带等）
 
 # LiteLLM — 统一 LLM 路由 (39k⭐, MIT)
 # 替换自研 free_api_pool.py: 负载均衡、故障转移、速率限制
-litellm>=1.84.0,<2.0.0
+litellm>=1.109.0,<2.0.0
 
 # mem0 — AI 记忆层 (50k⭐, Apache 2.0)
 # 替换 shared_memory.py 的 RAG 部分: 向量嵌入、语义搜索、冲突消解
