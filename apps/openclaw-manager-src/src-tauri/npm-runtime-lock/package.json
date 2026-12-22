@@ -13,7 +13,7 @@
     "@modelcontextprotocol/server-sequential-thinking": "2026.7.4",
     "@playwright/mcp": "0.0.78",
     "open-computer-use": "0.3.1",
-    "openclaw": "2026.7.2-beta.7",
+    "openclaw": "2026.12.17",
     "superpowers-mcp": "6.2.0"
   },
   "overrides": {
